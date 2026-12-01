@@ -1,16 +1,21 @@
-## Hi there 👋
+# Douglas Bjerkhoel
 
-<!--
-**dbjerkhoel-lgtm/dbjerkhoel-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Owner of Hands in the Smoke, a custom software business in Ceres, California.
 
-Here are some ideas to get you started:
+I build websites and business systems for small businesses: booking, ordering, registration, and payments, with simple owner admins the owner can run without help. Clients own everything. Their site, domain, accounts, and data stay in their name.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Live work
+
+- Hands in the Smoke, bilingual business website: https://handsinthesmoke.com
+- Modesto Strykerz FC, registration and payments platform: https://modestostrykerz.com
+- Creative Lex Custom Co., custom ordering system: https://creativelexcustomco.com
+- Juan Da Barber, booking platform: https://juandabarber.com
+- Gellyball Run N Gun, bilingual booking website: https://runngun.party
+
+## What I build with
+
+JavaScript, TypeScript, React, Cloudflare Workers and Pages, D1, Square APIs.
+
+## Contact
+
+doug@handsinthesmoke.com
