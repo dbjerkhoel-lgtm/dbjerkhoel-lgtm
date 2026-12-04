@@ -14,7 +14,7 @@ I build websites and business systems for small businesses: booking, ordering, r
 
 ## What I build with
 
-JavaScript, TypeScript, React, Cloudflare Workers and Pages, D1, Square APIs.
+JavaScript, TypeScript, React, Cloudflare Workers and Pages, D1, Square APIs. I also build on Shopify, WordPress and WooCommerce, Supabase, Wix, Squarespace, and PHP, including custom WordPress plugins.
 
 ## Contact
 
